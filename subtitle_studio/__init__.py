@@ -16,6 +16,20 @@ FontImporter = FontStudio
 SubtitleCompositor = FontStudio
 from .profiles import LayoutProfile, MachinePolicy
 
+# 剪纸馆透明件聚合安全子系统（格图仍由声明引擎真实读出）。
+from .museum import (
+    CellSet,
+    ContourVersion,
+    Denial,
+    FrameAudit,
+    FrameAuditor,
+    GridPlate,
+    LoanDesk,
+    LoanResult,
+    PlateRevision,
+    Registry,
+)
+
 __all__ = [
     "FontStudio",
     "FontImporter",
@@ -29,6 +43,16 @@ __all__ = [
     "BudgetExceeded",
     "CanvasOverflow",
     "CycleDetected",
+    "CellSet",
+    "GridPlate",
+    "ContourVersion",
+    "PlateRevision",
+    "Registry",
+    "FrameAudit",
+    "FrameAuditor",
+    "LoanDesk",
+    "LoanResult",
+    "Denial",
 ]
 
 __version__ = "1.0.0"

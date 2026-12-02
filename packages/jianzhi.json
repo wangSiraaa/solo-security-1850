@@ -1,0 +1,184 @@
+{
+  "schema": "grid-font-pack/1",
+  "id": "jianzhi",
+  "name": "剪纸馆透明件锁版包",
+  "version": "1.0.0",
+  "fallback": "?",
+  "glyphs": {
+    "甲": {
+      "primitive": "jz_jia",
+      "advance": 4
+    },
+    "乙": {
+      "primitive": "jz_yi",
+      "advance": 4
+    },
+    "丙": {
+      "primitive": "jz_bing",
+      "advance": 4
+    },
+    "?": {
+      "primitive": "jz_common",
+      "advance": 4
+    }
+  },
+  "primitives": {
+    "jz_jia": [
+      {
+        "op": "square",
+        "x": 0,
+        "y": 0
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 0
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 0
+      }
+    ],
+    "jz_yi": [
+      {
+        "op": "square",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 1
+      }
+    ],
+    "jz_bing": [
+      {
+        "op": "square",
+        "x": 0,
+        "y": 2
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 2
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "op": "square",
+        "x": 0,
+        "y": 3
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 3
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 3
+      },
+      {
+        "op": "square",
+        "x": 0,
+        "y": 4
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 4
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 4
+      }
+    ],
+    "jz_yi_bing": [
+      {
+        "op": "square",
+        "x": 0,
+        "y": 1
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 1
+      },
+      {
+        "op": "square",
+        "x": 0,
+        "y": 2
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 2
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 2
+      },
+      {
+        "op": "square",
+        "x": 0,
+        "y": 3
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 3
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 3
+      },
+      {
+        "op": "square",
+        "x": 0,
+        "y": 4
+      },
+      {
+        "op": "square",
+        "x": 1,
+        "y": 4
+      },
+      {
+        "op": "square",
+        "x": 2,
+        "y": 4
+      }
+    ],
+    "jz_common": [
+      {
+        "op": "square",
+        "x": 2,
+        "y": 4
+      }
+    ],
+    "jz_keep": [
+      {
+        "op": "square",
+        "x": 0,
+        "y": 0
+      }
+    ]
+  }
+}

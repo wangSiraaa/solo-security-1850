@@ -174,6 +174,17 @@ def cmd_selftest(args: argparse.Namespace) -> int:
     return 0 if result["ok"] else 1
 
 
+def cmd_museum(args: argparse.Namespace) -> int:
+    from .museum.acceptance import run_museum_acceptance
+
+    result = run_museum_acceptance(verbose=not args.quiet)
+    if args.format == "json":
+        _print_json(result)
+    else:
+        print(f"PASS: {len(result['checks'])} museum acceptance checks")
+    return 0 if result["ok"] else 1
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="python -m subtitle_studio",
@@ -250,6 +261,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_test.add_argument("--quiet", action="store_true")
     p_test.add_argument("--format", choices=["text", "json"], default="text")
     p_test.set_defaults(func=cmd_selftest)
+
+    p_museum = add_parser("museum", help="run the paper-cut museum aggregation acceptance narrative")
+    p_museum.add_argument("--quiet", action="store_true")
+    p_museum.add_argument("--format", choices=["text", "json"], default="text")
+    p_museum.set_defaults(func=cmd_museum)
 
     return parser
 
